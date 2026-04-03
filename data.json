@@ -1,0 +1,152 @@
+{
+  "bleeding": {
+    "danger": "🔴 HIGH",
+    "steps": [
+      "Take a clean cloth or bandage",
+      "Press firmly on the wound",
+      "Do NOT remove object stuck in wound",
+      "Keep patient lying down",
+      "Call 108 immediately"
+    ]
+  },
+
+  "burn": {
+    "danger": "🟡 MEDIUM",
+    "steps": [
+      "Cool burn under running water for 10 minutes",
+      "Do NOT apply ice",
+      "Cover with clean cloth",
+      "Avoid breaking blisters"
+    ]
+  },
+
+  "cpr": {
+    "danger": "🔴 CRITICAL",
+    "steps": [
+      "Check breathing",
+      "Place hands at chest center",
+      "Push hard and fast (100-120/min)",
+      "Continue until help arrives"
+    ]
+  },
+
+  "fracture": {
+    "danger": "🟡 HIGH",
+    "steps": [
+      "Immobilize the injured area",
+      "Do not move unnecessarily",
+      "Apply splint if available",
+      "Seek medical help"
+    ]
+  },
+
+  "snakebite": {
+    "danger": "🔴 CRITICAL",
+    "steps": [
+      "Keep patient calm and still",
+      "Do NOT suck venom",
+      "Remove tight items near bite",
+      "Rush to hospital immediately"
+    ]
+  },
+
+  "choking": {
+    "danger": "🔴 HIGH",
+    "steps": [
+      "Ask if patient can speak",
+      "Perform Heimlich maneuver",
+      "Repeat until object removed",
+      "Call emergency if needed"
+    ]
+  },
+
+  "stroke": {
+    "danger": "🔴 CRITICAL",
+    "steps": [
+      "Check face drooping",
+      "Check arm weakness",
+      "Check speech difficulty",
+      "Call emergency immediately"
+    ]
+  },
+
+  "heart attack": {
+    "danger": "🔴 CRITICAL",
+    "steps": [
+      "Make patient sit and rest",
+      "Loosen tight clothes",
+      "Call emergency immediately",
+      "Give aspirin if available"
+    ]
+  },
+
+  "asthma": {
+    "danger": "🟡 MEDIUM",
+    "steps": [
+      "Help patient sit upright",
+      "Use inhaler",
+      "Stay calm and monitor",
+      "Seek help if no improvement"
+    ]
+  },
+
+  "fever": {
+    "danger": "🟢 LOW",
+    "steps": [
+      "Give fluids",
+      "Allow rest",
+      "Use paracetamol if needed",
+      "Monitor temperature"
+    ]
+  },
+
+  "poison": {
+    "danger": "🔴 HIGH",
+    "steps": [
+      "Do NOT induce vomiting",
+      "Identify substance",
+      "Call emergency immediately",
+      "Keep patient calm"
+    ]
+  },
+
+  "drowning": {
+    "danger": "🔴 CRITICAL",
+    "steps": [
+      "Remove from water safely",
+      "Check breathing",
+      "Start CPR if needed",
+      "Call emergency"
+    ]
+  },
+
+  "shock": {
+    "danger": "🔴 HIGH",
+    "steps": [
+      "Lay patient down",
+      "Raise legs slightly",
+      "Keep warm",
+      "Call emergency"
+    ]
+  },
+
+  "allergy": {
+    "danger": "🟡 MEDIUM",
+    "steps": [
+      "Remove allergen",
+      "Use antihistamine",
+      "Monitor breathing",
+      "Seek help if severe"
+    ]
+  },
+
+  "diabetes": {
+    "danger": "🟡 MEDIUM",
+    "steps": [
+      "Check sugar level",
+      "Give glucose if low",
+      "Monitor condition",
+      "Seek help if unconscious"
+    ]
+  }
+}

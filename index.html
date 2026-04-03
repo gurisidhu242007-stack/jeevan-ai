@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jeevan AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🚑 Jeevan AI</h1>
+
+  <!-- MODE SELECT -->
+  <div id="modeSelect" class="card">
+    <h2>Select Mode</h2>
+    <button onclick="setMode('offline')">📴 Offline</button>
+    <button onclick="setMode('online')">🌐 Online</button>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app" class="hidden">
+
+    <h2 id="modeTitle"></h2>
+
+    <textarea id="description" placeholder="Describe patient condition or answer questions..."></textarea>
+
+    <div class="grid">
+      <button onclick="startEmergency()">🚨 Emergency</button>
+      <button onclick="findHelp()">🏥 Help Nearby</button>
+      <button onclick="startVoice()">🎤 Voice</button>
+      <button onclick="startCamera()">📷 Camera</button>
+    </div>
+
+    <div class="card">
+      <h3>📊 Live Monitoring</h3>
+      <div id="status"></div>
+    </div>
+
+  </div>
+
+</div>
+<select id="ageGroup">
+  <option value="adult">🧑 Adult</option>
+  <option value="child">👶 Child</option>
+  <option value="elderly">👴 Elderly</option>
+</select>
+
+<script src="script.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+
+</body>
+</html>
